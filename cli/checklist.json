@@ -1,0 +1,12 @@
+{
+    "pac_moa": {
+      "Bill of Quantity": 2,
+      "FN6 Radio": 2,
+      "FN6 Installation Transmission": 2,
+      "Bon de commande": 2,
+      "FN6 civil work":1
+    },
+    "pac_rfi": {
+      "Doc X": 3
+    }
+  }
